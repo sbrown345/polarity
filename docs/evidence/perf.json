@@ -1,0 +1,127 @@
+{
+  "prg": "bin/release/Polarity.prg",
+  "perf": {
+    "neutral": {
+      "fps": 45.14,
+      "frameMs": {
+        "p50": 21.7,
+        "p95": 24.42,
+        "max": 32.23
+      },
+      "watchMs": 9688.1,
+      "frames": 60,
+      "budget": {
+        "p95": 25
+      }
+    },
+    "exchange": {
+      "fps": 45.57,
+      "frameMs": {
+        "p50": 21.7,
+        "p95": 23.68,
+        "max": 29.59
+      },
+      "watchMs": 10349,
+      "frames": 60,
+      "budget": {
+        "p95": 25
+      }
+    },
+    "specials": {
+      "fps": 45.66,
+      "frameMs": {
+        "p50": 21.7,
+        "p95": 22.55,
+        "max": 29.49
+      },
+      "watchMs": 9385.8,
+      "frames": 60,
+      "budget": {
+        "p95": 25
+      }
+    },
+    "recover": {
+      "fps": 46.08,
+      "frameMs": {
+        "p50": 21.7,
+        "p95": 21.7,
+        "max": 21.7
+      },
+      "watchMs": 11637.2,
+      "frames": 60,
+      "budget": {
+        "p95": 25
+      }
+    },
+    "cutin": {
+      "fps": 39.62,
+      "frameMs": {
+        "p50": 21.7,
+        "p95": 36.44,
+        "max": 38.82
+      },
+      "watchMs": 10255.7,
+      "frames": 60,
+      "budget": {
+        "p95": 40,
+        "max": 50
+      }
+    },
+    "super": {
+      "fps": 41.74,
+      "frameMs": {
+        "p50": 21.7,
+        "p95": 32.59,
+        "max": 33.24
+      },
+      "watchMs": 10530.5,
+      "frames": 60,
+      "budget": {
+        "p95": 40,
+        "max": 50
+      }
+    },
+    "ultimate": {
+      "fps": 36.52,
+      "frameMs": {
+        "p50": 25.13,
+        "p95": 36.44,
+        "max": 38.82
+      },
+      "watchMs": 11159,
+      "frames": 60,
+      "budget": {
+        "p95": 40,
+        "max": 50
+      }
+    },
+    "ko": {
+      "fps": 44.72,
+      "frameMs": {
+        "p50": 21.7,
+        "p95": 26.81,
+        "max": 33.98
+      },
+      "watchMs": 9898.6,
+      "frames": 60,
+      "budget": {
+        "p95": 40,
+        "max": 50
+      }
+    },
+    "counter": {
+      "fps": 42.35,
+      "frameMs": {
+        "p50": 21.85,
+        "p95": 34.25,
+        "max": 35.96
+      },
+      "watchMs": 7664.8,
+      "frames": 60,
+      "budget": {
+        "p95": 40,
+        "max": 50
+      }
+    }
+  }
+}

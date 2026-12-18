@@ -1,0 +1,52 @@
+{
+  "limit": 2000000,
+  "peaks": {
+    "title": 434312,
+    "select": 868624,
+    "versus": 2738650,
+    "battle call": 2706710,
+    "battle cut-in": 2737510,
+    "result": 851584,
+    "intro": 431660,
+    "battle round end": 2708474,
+    "epilogue": 799800
+  },
+  "runs": {
+    "test/moves-hana.mj": {
+      "title": 434312,
+      "select": 868624,
+      "versus": 2738650,
+      "battle call": 2706710,
+      "battle cut-in": 2737510,
+      "result": 851584
+    },
+    "test/moves-kaiden.mj": {
+      "title": 434312,
+      "select": 868624,
+      "versus": 2738650,
+      "battle call": 2706710,
+      "battle cut-in": 2736510,
+      "result": 851584
+    },
+    "test/story-hana.mj": {
+      "intro": 431660,
+      "title": 434312,
+      "select": 868624,
+      "versus": 2738650,
+      "battle call": 2706710,
+      "battle round end": 2708474,
+      "result": 851584,
+      "epilogue": 799800
+    },
+    "test/story-kaiden.mj": {
+      "intro": 431660,
+      "title": 434312,
+      "select": 868624,
+      "versus": 2738650,
+      "battle call": 2706710,
+      "battle round end": 2708474,
+      "result": 851584,
+      "epilogue": 799800
+    }
+  }
+}

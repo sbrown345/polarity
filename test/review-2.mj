@@ -1,0 +1,6 @@
+press enter; wait 300ms; press enter; wait 300ms; press enter; wait 400ms; press enter; until view.mode == 4 8s; expect view.mode == 4
+press enter; wait 150ms; press enter; wait 150ms; press enter; wait 150ms; press enter; wait 150ms; press enter; wait 150ms; press enter; wait 150ms; press enter; wait 150ms; press enter
+until view.fight.phase == 1 6s; expect view.fight.phase == 1; set view.fight.held true
+set view.arena.names null; set view.arena.shadow null; set view.effects.glow null; set view.effects.hot null; set view.effects.streak null; set view.effects.streaks[*] null; set view.effects.beams[*] null; frames 5
+swipe left; wait 1200ms; set view.fight.player.meter 100; swipe down; wait 3s; expect view.fight.phase == 1
+set STAGES[0][3] null; call view.arena.loadStage 0; frames 5; expect view.arena.scenery[3] == null; shot out/evidence/review-2-nulls.png

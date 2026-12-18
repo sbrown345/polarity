@@ -1,0 +1,245 @@
+{
+  "version": 1,
+  "by": "fn",
+  "device": "fenix9pro51mm",
+  "costsFrom": "fenix9pro51mm",
+  "frames": 60,
+  "watchMs": 1724.0635979805254,
+  "frameP95Ms": 35.14,
+  "totals": {
+    "bytecodeMs": 7.199447849999967,
+    "nativeMs": 5.481705176693525,
+    "totalMs": 12.681153026693492
+  },
+  "rows": [
+    {
+      "key": "(no bytecode caller)",
+      "bytecodeMs": 0.000010499999999999994,
+      "nativeMs": 0,
+      "totalMs": 0.000010499999999999994
+    },
+    {
+      "key": "Arena.call",
+      "bytecodeMs": 0.021845250000000004,
+      "nativeMs": 0,
+      "totalMs": 0.021845250000000004
+    },
+    {
+      "key": "Arena.draw",
+      "bytecodeMs": 2.2675679249999674,
+      "nativeMs": 1.5767482646263566,
+      "totalMs": 3.844316189626324
+    },
+    {
+      "key": "Arena.drawBackdrop",
+      "bytecodeMs": 0.2898434000000001,
+      "nativeMs": 0.6632859346300993,
+      "totalMs": 0.9531293346300994
+    },
+    {
+      "key": "Arena.drawLiveSide",
+      "bytecodeMs": 0.10570525000000003,
+      "nativeMs": 0.08286602193333333,
+      "totalMs": 0.18857127193333337
+    },
+    {
+      "key": "Arena.finishCall",
+      "bytecodeMs": 0.04160800000000002,
+      "nativeMs": 0,
+      "totalMs": 0.04160800000000002
+    },
+    {
+      "key": "Arena.hud",
+      "bytecodeMs": 0.3276472500000002,
+      "nativeMs": 0.2638044471428576,
+      "totalMs": 0.5914516971428578
+    },
+    {
+      "key": "Arena.loadStep",
+      "bytecodeMs": 0.0051850750000000025,
+      "nativeMs": 0.00012825666666666668,
+      "totalMs": 0.005313331666666669
+    },
+    {
+      "key": "Arena.overlay",
+      "bytecodeMs": 0.000238875,
+      "nativeMs": 0.029503575,
+      "totalMs": 0.02974245
+    },
+    {
+      "key": "Arena.paintHudSide",
+      "bytecodeMs": 0.007177275000000007,
+      "nativeMs": 0.020748150000000003,
+      "totalMs": 0.02792542500000001
+    },
+    {
+      "key": "Arena.stamp",
+      "bytecodeMs": 0.08062600000000003,
+      "nativeMs": 0.43590783686666607,
+      "totalMs": 0.5165338368666661
+    },
+    {
+      "key": "Cast.choose",
+      "bytecodeMs": 0.003496325000000002,
+      "nativeMs": 0,
+      "totalMs": 0.003496325000000002
+    },
+    {
+      "key": "Cast.load",
+      "bytecodeMs": 0.0044348500000000015,
+      "nativeMs": 0,
+      "totalMs": 0.0044348500000000015
+    },
+    {
+      "key": "Cast.loaded",
+      "bytecodeMs": 0.0018333000000000004,
+      "nativeMs": 0.00012062666666666668,
+      "totalMs": 0.001953926666666667
+    },
+    {
+      "key": "Cast.loadPose",
+      "bytecodeMs": 0.003297175,
+      "nativeMs": 0.00025651333333333336,
+      "totalMs": 0.0035536883333333338
+    },
+    {
+      "key": "Cast.paint",
+      "bytecodeMs": 0.0024430000000000007,
+      "nativeMs": 0,
+      "totalMs": 0.0024430000000000007
+    },
+    {
+      "key": "Cast.paintAt",
+      "bytecodeMs": 0.3137382499999999,
+      "nativeMs": 0.36145529514628966,
+      "totalMs": 0.6751935451462896
+    },
+    {
+      "key": "Effects.bloom",
+      "bytecodeMs": 0.03105375000000002,
+      "nativeMs": 0.05170638995000002,
+      "totalMs": 0.08276013995000005
+    },
+    {
+      "key": "Effects.burst",
+      "bytecodeMs": 0.15979862500000017,
+      "nativeMs": 0,
+      "totalMs": 0.15979862500000017
+    },
+    {
+      "key": "Effects.drawFront",
+      "bytecodeMs": 0.31641364999999994,
+      "nativeMs": 0,
+      "totalMs": 0.31641364999999994
+    },
+    {
+      "key": "Effects.drawImpactFrame",
+      "bytecodeMs": 0.007917875000000005,
+      "nativeMs": 0.00285501043125,
+      "totalMs": 0.010772885431250006
+    },
+    {
+      "key": "Effects.hotAt",
+      "bytecodeMs": 0.012429200000000001,
+      "nativeMs": 0.03418559733333333,
+      "totalMs": 0.04661479733333333
+    },
+    {
+      "key": "Effects.lens",
+      "bytecodeMs": 0.17676749999999988,
+      "nativeMs": 0,
+      "totalMs": 0.17676749999999988
+    },
+    {
+      "key": "Effects.particles",
+      "bytecodeMs": 0.4242358750000015,
+      "nativeMs": 0.2124398191666666,
+      "totalMs": 0.6366756941666681
+    },
+    {
+      "key": "Effects.speedLines",
+      "bytecodeMs": 1.1573099999999967,
+      "nativeMs": 1.3540596177000068,
+      "totalMs": 2.5113696177000033
+    },
+    {
+      "key": "Effects.sprite",
+      "bytecodeMs": 0.19392432499999954,
+      "nativeMs": 0.18525073926666671,
+      "totalMs": 0.37917506426666625
+    },
+    {
+      "key": "Effects.step",
+      "bytecodeMs": 0.35781864999999957,
+      "nativeMs": 0,
+      "totalMs": 0.35781864999999957
+    },
+    {
+      "key": "Feedback.flush",
+      "bytecodeMs": 0.008467900000000004,
+      "nativeMs": 0.041797466666666665,
+      "totalMs": 0.050265366666666665
+    },
+    {
+      "key": "Feedback.play",
+      "bytecodeMs": 0.0035176750000000014,
+      "nativeMs": 0.00006031333333333334,
+      "totalMs": 0.0035779883333333343
+    },
+    {
+      "key": "Feedback.playMusic",
+      "bytecodeMs": 0.003570350000000001,
+      "nativeMs": 0.0502616,
+      "totalMs": 0.053831949999999996
+    },
+    {
+      "key": "frameTakes",
+      "bytecodeMs": 0.00637175,
+      "nativeMs": 0.0018312,
+      "totalMs": 0.00820295
+    },
+    {
+      "key": "Match.decided",
+      "bytecodeMs": 0.07018199999999995,
+      "nativeMs": 0,
+      "totalMs": 0.07018199999999995
+    },
+    {
+      "key": "Match.roundEnd",
+      "bytecodeMs": 0.0070416500000000035,
+      "nativeMs": 0,
+      "totalMs": 0.0070416500000000035
+    },
+    {
+      "key": "Match.step",
+      "bytecodeMs": 0.055043800000000004,
+      "nativeMs": 0,
+      "totalMs": 0.055043800000000004
+    },
+    {
+      "key": "PolarityView.onUpdate",
+      "bytecodeMs": 0.5312509999999997,
+      "nativeMs": 0.015074700000000016,
+      "totalMs": 0.5463256999999998
+    },
+    {
+      "key": "Tips.draw",
+      "bytecodeMs": 0.08128049999999994,
+      "nativeMs": 0,
+      "totalMs": 0.08128049999999994
+    },
+    {
+      "key": "Tips.update",
+      "bytecodeMs": 0.11624549999999992,
+      "nativeMs": 0,
+      "totalMs": 0.11624549999999992
+    },
+    {
+      "key": "warmBitmap",
+      "bytecodeMs": 0.002108575,
+      "nativeMs": 0.09735780083333334,
+      "totalMs": 0.09946637583333334
+    }
+  ],
+  "findings": []
+}

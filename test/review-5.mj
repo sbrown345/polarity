@@ -1,0 +1,6 @@
+press enter; wait 300ms; press enter; wait 300ms; press enter; wait 400ms; swipe left; wait 300ms; press enter; until view.mode == 4 8s; expect view.mode == 4
+press enter; wait 150ms; press enter; wait 150ms; press enter; wait 150ms; press enter; wait 150ms; press enter; wait 150ms; press enter; wait 150ms; press enter; wait 150ms; press enter
+until view.fight.phase == 1 6s; expect view.fight.phase == 1; set view.fight.tactic 7; set view.fight.decision 100000; set view.fight.player.x -110; set view.fight.cpu.x 110; wait 300ms
+expect view.fight.player.kind == 1; expect view.fight.cpu.x == 110; swipe left; until view.fight.player.state == 3 1s; expect view.fight.player.state == 3
+until view.fight.player.age >= 9 1s; expect view.fight.player.age == 9; shot out/evidence/lance-first-active.png; expect view.fight.cpu.life == 1000
+until view.fight.cpu.life < 1000 1s; expect view.fight.cpu.life < 1000; shot out/evidence/lance-hit.png; expect view.fight.player.age == 10

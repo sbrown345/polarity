@@ -1,0 +1,5 @@
+bin/
+gen/
+out/
+node_modules/
+*.sf2

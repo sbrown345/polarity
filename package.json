@@ -1,0 +1,14 @@
+{
+  "name": "polarity",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "pngjs": "7.0.0",
+    "sharp": "0.35.6"
+  },
+  "devDependencies": {
+    "@types/pngjs": "^6.0.5",
+    "bun-types": "1.4.5",
+    "typescript": "7.0.2"
+  }
+}

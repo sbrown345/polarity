@@ -1,0 +1,29 @@
+Review 11: test/hana.mj against the integrated game (debug build, mj).
+
+== old test/hana.mj
+> until view.mode == 3 6s: {"matched":false,"watchMs":6010.9}
+mj: step "expect view.fight.player.wins == 2" failed: view.fight.player.wins == 2 is false: view.fight.player.wins is 0
+(all 9 'until view.fight.phase == 1' steps also missed; an unmatched until doesn't fail, so only the last expect caught it)
+
+== new test/hana.mj (written by tools/duel.ts)
+[ 23661.9 ms] round cpu level 0
+[ 46077.3 ms] round cpu level 0
+> until view.mode == 3 6s: {"matched":true,"watchMs":0}
+> expect view.mode == 3: {"ok":true}
+> until view.mode == 4 8s: {"matched":true,"watchMs":2242.7}
+> expect view.mode == 4: {"ok":true}
+> expect view.fight.phase == 1: {"ok":true}
+> expect view.fight.phase >= 3: {"ok":true}
+> expect view.fight.phase == 1: {"ok":true}
+> expect view.fight.phase >= 3: {"ok":true}
+> until view.mode == 5 12s: {"matched":true,"watchMs":5116.8}
+> expect view.mode == 5: {"ok":true}
+> expect view.fight.lead.wins == 2: {"ok":true}
+> expect no warning /pool/: {"ok":true}
+player states entered: 0 1 2 3 4 5 6 7 8 9 11 12 13 14 15 16 17 (JAB 0 KICK 1 HEAVY 2 SPECIAL 3 ANTIAIR 4 SUPER 5 ULTIMATE 6 ADVANCE 8 RETREAT 9 DASH 11 HOP 12 HIT 13 BLOCKSTUN 14 DOWNED 15 RISE 16 KO 17)
+
+== new test/kaiden.mj
+[ 23120.9 ms] round cpu level 0
+[ 42566.7 ms] round cpu level 0
+
+Result screen: docs/evidence/duel-hana-result.png

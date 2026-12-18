@@ -1,0 +1,5 @@
+tap 233 39; press enter; wait 300ms; press enter; wait 300ms; press enter; wait 400ms; press enter; until view.mode == 4 8s; expect view.mode == 4; press back; until view.fight.phase == 1 6s; expect view.fight.phase == 1
+set view.fight.held true; set view.fight.player.meter 100; swipe down; until view.fight.ticks == 16 2s; expect view.fight.phase == 2; expect view.feedback.counts[12] == 1; expect view.feedback.counts[34] == 1
+set view.fight.held false; set view.fight.cpu.meter 100; set view.fight.sequence 3; set view.fight.decision 0; set view.fight.ticks 21; set view.previous 0; frames 1
+expect view.fight.phase == 2; expect view.arena.cutKey == 2; expect view.fight.lead.kind == 1
+wait 450ms; expect view.feedback.counts[12] == 2; expect view.feedback.counts[34] == 2

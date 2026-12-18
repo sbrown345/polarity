@@ -1,0 +1,2 @@
+wait 1s; set view.feedback.vibration false; call view.startEpilogue 0; wait 100ms; set view.captions.index 999
+wait 1500ms; expect view.knocks == 2; wait 3s; shot out/evidence/review-9-coda-wait.png; press enter; wait 300ms; expect view.knocks == 3

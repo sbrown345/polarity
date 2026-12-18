@@ -1,0 +1,25 @@
+Review 13: tools/stages.test.ts against tools/stages.ts.
+
+== before (41f6785^, decides by whether the stage folder exists)
+-   "atlantis_backdrop",
++   "atlantis_sky",
++   "atlantis_far",
++   "atlantis_mid",
++   "atlantis_near",
++   "atlantis_fore",
+- Expected  - 1
++ Received  + 5
+(fail) an empty stage folder falls back to the intro painting [40.16ms]
+-   "atlantis_backdrop",
++   "atlantis_sky",
++   "atlantis_far",
++   "atlantis_mid",
++   "atlantis_near",
++   "atlantis_fore",
+- Expected  - 1
++ Received  + 5
+(fail) a partial layer set uses the painting and names the missing layers [41.73ms]
+
+== after
+ 2 pass
+ 0 fail

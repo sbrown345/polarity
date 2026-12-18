@@ -1,0 +1,8 @@
+tap 233 39; press enter; wait 300ms; press enter; wait 300ms; press enter; wait 400ms; press enter; set view.chapter 5; until view.mode == 4 8s; expect view.mode == 4
+press back; until view.fight.phase == 1 6s; expect view.fight.phase == 1
+set view.fight.cpu.meter 100; set view.fight.cpu.life 250; set view.fight.player.life 250; set view.fight.decision 0; set view.fight.sequence 0
+until view.fight.phase == 2 2s; expect view.fight.phase == 2; set view.fight.player.meter 100; until view.fight.phase == 1 2s
+swipe down; wait 450ms; expect view.fight.phase == 2; expect view.arena.cutKey == 1; expect view.fight.cpu.state == 6
+press back; tap 233 206; wait 300ms; expect view.paused == true; expect view.guide.page == 0
+swipe left; wait 300ms; expect view.guide.page == 1; press back; expect view.paused == true; expect view.fight.phase == 2; expect view.arena.cutKey == 1
+press back; expect view.paused == false; wait 3s

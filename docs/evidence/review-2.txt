@@ -1,0 +1,18 @@
+Review 2 (catch half): test/review-2.mj nulls every bitmap warmBitmap() hands out mid-fight (HUD names, shadow, glow, hot, streak, beams),
+throws a special and a super, then reloads Giza with its near layer's STAGES row set to null (what tools/stages.ts writes for a backdrop-only stage).
+mj never throws OutOfGraphicsMemoryException, so this checks the callers of the null that warmBitmap's catch returns.
+
+== before
+[  7190.0 ms] Unexpected Type Error: expected a bitmap
+[  7190.0 ms]   at Arena.hud (source/Arena.mc:450)
+[  7190.0 ms]   at Arena.draw (source/Arena.mc:389)
+[  7190.0 ms]   at PolarityView.drawBattle (source/PolarityView.mc:397)
+[  7190.0 ms]   at PolarityView.onUpdate (source/PolarityView.mc:257)
+
+== after
+> set STAGES[0][3] null: {"set":"STAGES[0][3] = null"}
+> call view.arena.loadStage 0: {"result":"null","ms":32.02}
+> expect view.arena.scenery[3] == null: {"ok":true}
+11881 ms watch time, 423 frames, simulated in 16118 ms
+
+Screen after: docs/evidence/review-2-nulls.png

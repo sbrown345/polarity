@@ -1,0 +1,46 @@
+tap 233 39; press enter; wait 600ms; expect view.mode == 1; shot out/evidence/onboard/title.png
+press enter; wait 500ms; expect view.mode == 7; expect view.homeRow == 0; shot out/evidence/onboard/menu.png
+press up; expect view.homeRow == 3; shot out/evidence/onboard/menu-intro.png; press enter; wait 600ms; expect view.mode == 0; expect view.shot == 0; expect view.cue == 0
+tap 233 233; wait 300ms; expect view.mode == 7; expect view.homeRow == 3
+tap 233 400; wait 600ms; expect view.mode == 0; expect view.shot == 0; press back; wait 300ms; expect view.mode == 7; press down; expect view.homeRow == 0
+press down; wait 300ms; expect view.homeRow == 1; shot out/evidence/onboard/menu-how-to-play.png; press enter; wait 700ms; expect view.mode == 8; expect view.guide.page == 0; shot out/evidence/onboard/card-1-buttons.png
+press enter; wait 700ms; expect view.guide.page == 1; shot out/evidence/onboard/card-2-touch.png
+swipe left; wait 700ms; expect view.guide.page == 2; shot out/evidence/onboard/card-3-swipes.png
+press down; wait 2600ms; expect view.guide.page == 3; shot out/evidence/onboard/card-4-meter.png; wait 1300ms; shot out/evidence/onboard/card-4-meter-low-life.png
+swipe right; wait 400ms; expect view.guide.page == 2; swipe left; wait 400ms; expect view.guide.page == 3
+tap 233 233; wait 700ms; expect view.guide.page == 4; shot out/evidence/onboard/card-5-pause.png
+press enter; wait 400ms; expect view.mode == 7; expect view.homeRow == 0
+press down; wait 200ms; press enter; wait 400ms; expect view.mode == 8; press back; wait 400ms; expect view.mode == 7; expect view.homeRow == 1
+press down; wait 200ms; expect view.homeRow == 2; press enter; wait 500ms; expect view.mode == 9; shot out/evidence/onboard/settings.png
+press back; wait 300ms; expect view.mode == 7; expect view.homeRow == 2; press up; wait 200ms; press up; wait 200ms; expect view.homeRow == 0
+press enter; wait 500ms; expect view.mode == 2; press enter; until view.mode == 4 10s; expect view.chapter == 0; press back; until view.fight.phase == 1 8s
+expect view.tips.done == 0; set view.fight.held true; until view.tips.tip == 0 2s; until view.tips.drawn == 0 2s; until view.tips.step == 4 2s; wait 300ms; expect view.tips.tip == 0; shot out/evidence/onboard/tip-heart-ray.png
+swipe left; until view.tips.tip != 0 1s; expect view.tips.done == 1
+until view.tips.tip == 1 3s; until view.tips.drawn == 1 2s; until view.tips.step == 4 2s; wait 300ms; expect view.tips.tip == 1; shot out/evidence/onboard/tip-walk.png
+hold up 1500ms; expect view.tips.done == 3
+until view.tips.tip == 2 3s; until view.tips.drawn == 2 2s; until view.tips.step == 4 2s; wait 300ms; expect view.tips.tip == 2; shot out/evidence/onboard/tip-jab.png
+press enter; until view.tips.tip != 2 1s; expect view.tips.done == 7
+until view.tips.tip == 3 3s; until view.tips.drawn == 3 2s; until view.tips.step == 4 2s; wait 300ms; expect view.tips.tip == 3; shot out/evidence/onboard/tip-heavy.png
+tap 330 200; until view.tips.tip != 3 1s; expect view.tips.done == 15; wait 1s
+set view.fight.player.x 130; set view.fight.cpu.x 330; set view.fight.cpu.state 2; set view.fight.cpu.age 0; until view.tips.tip == 4 1s; until view.tips.drawn == 4 2s; until view.tips.step == 4 1s; wait 300ms; expect view.tips.tip == 4; shot out/evidence/onboard/tip-guard.png
+press down; until view.tips.tip != 4 1s; expect view.tips.done == 31; wait 1s
+set view.fight.cpu.life 1000; set view.fight.player.meter 100; until view.tips.tip == 5 1s; until view.tips.drawn == 5 2s; until view.tips.step == 4 2s; wait 300ms; expect view.tips.tip == 5; shot out/evidence/onboard/tip-super.png
+swipe down; until view.fight.phase == 2 1s; expect view.tips.done == 63; expect view.tips.tip == -1; until view.fight.phase == 1 4s
+set view.fight.cpu.life 1000; set view.fight.player.meter 100; set view.fight.player.life 250; until view.tips.tip == 6 1s; until view.tips.drawn == 6 2s; until view.tips.step == 4 2s; wait 300ms; expect view.tips.tip == 6; shot out/evidence/onboard/tip-ultimate.png
+swipe down; until view.fight.phase == 2 1s; expect view.tips.done == 127; until view.fight.phase == 1 4s; wait 1s; expect view.fight.round == 1; expect view.tips.tip == -1; expect view.tips.bmp == null
+press back; wait 300ms; expect view.paused == true; expect storage /tips=127/; shot out/evidence/onboard/pause-resume.png
+press down; wait 200ms; press enter; wait 300ms; expect view.movesPage == 0; shot out/evidence/onboard/moves-1.png; press enter; wait 300ms; expect view.movesPage == 1; shot out/evidence/onboard/moves-2.png
+press back; wait 300ms; expect view.movesPage == -1; expect view.paused == true; shot out/evidence/onboard/pause.png
+press down; expect view.row == 2; shot out/evidence/onboard/pause-how-to-play.png; set view.fight.remaining 1234
+press enter; wait 300ms; expect view.guide.page == 0; expect view.paused == true; shot out/evidence/onboard/pause-buttons.png
+swipe left; expect view.guide.page == 1; press back; expect view.guide == null; expect view.row == 2; expect view.paused == true
+tap 233 206; expect view.guide.page == 0; tap 233 233; expect view.guide.page == 1; press down; expect view.guide.page == 2; shot out/evidence/onboard/pause-swipes.png
+press enter; expect view.guide.page == 3; swipe left; expect view.guide.page == 4; press enter; expect view.guide == null; expect view.paused == true
+expect view.mode == 4; expect view.fight.round == 1; expect view.fight.remaining == 1234; tap 233 114; wait 300ms; expect view.paused == false; expect view.fight.remaining < 1234
+relaunch; wait 1s; tap 233 39; press enter; wait 600ms; expect view.mode == 1; press enter; wait 400ms; press enter; wait 400ms; expect view.mode == 2
+press enter; until view.mode == 4 10s; press back; until view.fight.phase == 1 8s; expect view.tips.done == 127; wait 3s; expect view.tips.tip == -1; expect view.tips.bmp == null
+press back; wait 300ms; press up; wait 200ms; press up; wait 200ms; expect view.row == 5; press enter; wait 500ms; expect view.mode == 1
+press enter; wait 400ms; press down; wait 200ms; press down; wait 200ms; press enter; wait 400ms; expect view.mode == 9; press down; wait 200ms; press down; wait 200ms; shot out/evidence/onboard/settings-reset-tips.png
+press enter; wait 300ms; expect view.tips.done == 0; expect storage /tips=0/; shot out/evidence/onboard/settings-tips-reset.png
+press down; wait 200ms; press enter; wait 400ms; expect view.mode == 7; press up; wait 200ms; press up; wait 200ms; press enter; wait 400ms; press enter; until view.mode == 4 10s; press back; until view.fight.phase == 1 8s
+until view.tips.tip == 0 2s; expect view.tips.tip == 0

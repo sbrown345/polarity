@@ -1,0 +1,40 @@
+Review 4: Kaiden spams one projectile every 185 ms from the first LIVE frame (test/review-4-left.mj, test/review-4-down.mj, debug build, mj).
+Round results in watch time. 'level' is the chapter index (0 = chapter 1).
+
+== left-before
+[ 23387.0 ms] round player level 0
+[ 46882.0 ms] round player level 0
+[ 71580.3 ms] round player level 1
+[ 92797.9 ms] round cpu level 1
+
+== down-before
+[ 20551.3 ms] round player level 0
+[ 39113.7 ms] round player level 0
+[ 63264.4 ms] round player level 1
+[ 81806.4 ms] round player level 1
+
+== left-after
+[ 27262.3 ms] round cpu level 0
+[ 45600.9 ms] round cpu level 0
+[ 77279.0 ms] round cpu level 0
+[100754.7 ms] round cpu level 0
+
+== down-after
+[ 24405.4 ms] round player level 0
+[ 42394.3 ms] round cpu level 0
+[ 67214.6 ms] round player level 0
+[ 97213.6 ms] round player level 1
+
+== left-level5
+[ 18682.5 ms] round cpu level 5
+[ 33467.9 ms] round cpu level 5
+[ 65020.3 ms] round cpu level 0
+[ 88308.9 ms] round cpu level 0
+
+== down-level5
+[ 19293.5 ms] round cpu level 5
+[ 35451.7 ms] round player level 5
+[ 51318.3 ms] round cpu level 5
+[ 80849.6 ms] round player level 0
+
+The level5 runs add 'set view.fight.level 5' after the first LIVE frame; the rematch that follows is a new Match at chapter 1 (level 0).

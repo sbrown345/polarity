@@ -1,0 +1,3 @@
+press enter; wait 300ms; press enter; wait 300ms; press enter; wait 400ms; press enter; until view.mode == 4 8s
+expect view.mode == 4; expect view.fight.phase == 5; expect view.captions.index == 0; suspend 1s; expect view.paused == true
+press back; wait 200ms; expect view.paused == false; expect view.captions.index == 0; expect view.fight.phase == 5

@@ -1,0 +1,10 @@
+{
+  "hana": {
+    "before": "I remember your light.",
+    "win": "I kept my hand open.\nYou took it."
+  },
+  "kaiden": {
+    "before": "I chose this path.",
+    "win": "I faced you alone.\nWhy do I know your grief?"
+  }
+}

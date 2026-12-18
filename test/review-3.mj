@@ -1,0 +1,4 @@
+press enter; wait 300ms; press enter; wait 300ms; press enter; wait 400ms; press enter; until view.mode == 4 8s
+press enter; wait 150ms; press enter; wait 150ms; press enter; wait 150ms; press enter; wait 150ms; press enter; wait 150ms; press enter; wait 150ms; press enter; wait 150ms; press enter
+until view.fight.phase == 1 6s; expect view.fight.phase == 1; set view.fight.held true; wait 300ms
+set view.fight.player.x -150; set view.fight.cpu.x 150; wait 100ms; hold up 1200ms; expect view.fight.player.x > -20; expect view.fight.direction == 7

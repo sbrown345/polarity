@@ -1,0 +1,4 @@
+press enter; wait 300ms; press enter; wait 300ms; press enter; wait 400ms; press enter; until view.mode == 4 8s; expect view.mode == 4
+press enter; wait 150ms; expect view.captions.index == 1; suspend 8s; expect view.paused == true
+press back; wait 100ms; expect view.paused == false; expect view.captions.index == 1
+until view.captions.index == 2 8s; expect view.captions.index == 2
