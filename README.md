@@ -2,6 +2,17 @@
 
 A one-on-one fighter for the fenix 9 Pro. Hana Solenne and Kaiden Vorr fight through six chapters of the Harvest, from Giza to the Inner Light. Each chapter opens with a short exchange and ends with a win quote. After the sixth win comes the fighter's ending, then a coda for both. Win two 60-second rounds to clear a chapter. A tie at the bell goes to the next hit that changes the score.
 
+<p align="center">
+  <a href="media/fight.mp4"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="media/fight.png">
+    <img src="media/fight-preview.png" width="300" alt="Hana fires a beam across the arena at Kaiden.">
+  </picture></a>
+</p>
+
+**[Watch Hana fight Kaiden (MP4)](media/fight.mp4)** · [Opening film](media/intro.mp4) · [Watch cut](media/intro-watch.mp4)
+
+I locked the zoom and switched off camera shake in [monkeyjump](https://github.com/sbrown345/monkeyjump) so you can follow the fighters through the beam attack.
+
 The intro plays at launch and again after 25 seconds on the title or its menu. Press any button or tap outside the speaker to skip it. START on the title opens the menu. Pick STORY, HOW TO PLAY, SETTINGS or WATCH INTRO. WATCH INTRO replays the film and returns to the menu when you skip it or it ends.
 
 Every launch starts muted. Tap the crossed-out speaker at the top of the intro, title or Home screen to hear the game. On fighter select it sits to the left of CHOOSE YOUR PATH. Tap it again to mute. During the film, the soundtrack joins at the current scene.
