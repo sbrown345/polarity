@@ -28,7 +28,7 @@ export function fail(message: string): never {
 // While the returned switch is on, every new bitmap throws Graphics.OutOfGraphicsMemoryException, as a full graphics
 // pool does on the watch (mj itself only warns).
 export function poolSwitch(s: Run) {
-  const sim = s.sim as unknown as {chargeGraphicsPool(b: object, n: number): void, vm: {throwException(path: string, msg: string): never}};
+  const sim = s.sim as unknown as {chargeGraphicsPool(b: object, n: number): boolean, vm: {throwException(path: string, msg: string): never}};
   const state = {full: false, refused: 0};
   const charge = sim.chargeGraphicsPool.bind(sim);
   sim.chargeGraphicsPool = (bitmap, bytes) => {
@@ -36,7 +36,7 @@ export function poolSwitch(s: Run) {
       state.refused++;
       sim.vm.throwException("Toybox.Graphics.OutOfGraphicsMemoryException", "graphics pool full (test)");
     }
-    charge(bitmap, bytes);
+    return charge(bitmap, bytes);
   };
   return state;
 }

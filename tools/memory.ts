@@ -9,7 +9,7 @@ const PHASES = ["call", "live", "cut-in", "round end", "result", "talk"];
 type Value = unknown;
 interface Sim {
   crash: unknown;
-  chargeGraphicsPool(bitmap: object, bytes: number): void;
+  chargeGraphicsPool(bitmap: object, bytes: number): boolean;
   graphicsPoolLive(): number;
   walk(by: undefined, extraRoots: object[]): {pool: number};
 }
@@ -26,7 +26,7 @@ export async function screenPeaks(prg: string, script: string) {
     const read = (path: string) => { try { return resolvePath(sim, path) as Value; } catch { return null; } };
     const charge = sim.chargeGraphicsPool.bind(sim);
     sim.chargeGraphicsPool = (bitmap, bytes) => {
-      charge(bitmap, bytes);
+      const fits = charge(bitmap, bytes);
       const mode = read("view.mode");
       const phase = mode === 4 ? read("view.fight.phase") as number : -1;
       const pState = mode === 4 ? read("view.fight.player.state") as number : -1;
@@ -36,6 +36,7 @@ export async function screenPeaks(prg: string, script: string) {
         mode === 4 ? (dual && phase === 2 ? "battle counter cut-in" : "battle " + PHASES[phase]) : MODES[mode as number] ?? "start";
       const live = sim.walk(undefined, [bitmap]).pool;
       if (live > (peaks[label] ?? 0)) peaks[label] = live;
+      return fits;
     };
   };
   watch(s.sim as unknown as Sim);
