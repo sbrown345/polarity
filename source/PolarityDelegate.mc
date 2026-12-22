@@ -42,8 +42,9 @@ class PolarityDelegate extends WatchUi.InputDelegate {
         } else if (key == WatchUi.KEY_ENTER) {
             view.fight.queue(view.fight.direction == ADVANCE ? KICK : JAB);
         } else if ((key == WatchUi.KEY_UP || key == WatchUi.KEY_DOWN) && view.fight.takesInput()) {
-            // UP walks until it is released. DOWN can't be held (that opens the watch's DOWN shortcut), so a press
-            // backs off for a stride.
+            // UP walks until it is released. A long DOWN opens the watch's DOWN shortcut, so a tap backs off for a
+            // whole stride. A keyboard has no shortcut, so there it backs off for as long as it is held.
+            view.fight.backing = key == WatchUi.KEY_DOWN;
             view.fight.direction = key == WatchUi.KEY_UP ? ADVANCE : RETREAT;
             view.fight.stride = key == WatchUi.KEY_UP ? 0 : 18;
         }
@@ -52,7 +53,8 @@ class PolarityDelegate extends WatchUi.InputDelegate {
 
     function onKeyReleased(event) {
         var key = event.getKey();
-        if (key == WatchUi.KEY_UP || key == WatchUi.KEY_MENU) { view.fight.direction = IDLE; }
+        if (key == WatchUi.KEY_DOWN) { view.fight.backing = false; }
+        else if ((key == WatchUi.KEY_UP || key == WatchUi.KEY_MENU) && view.fight.direction == ADVANCE) { view.fight.direction = IDLE; }
         return true;
     }
 

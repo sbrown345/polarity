@@ -26,6 +26,7 @@ class Match {
     var lead as Fighter or Null = null;
     var direction = IDLE;
     var stride = 0;
+    var backing = false;
     var action = IDLE;
     var buffer = 0;
     var decision = 0;
@@ -263,7 +264,10 @@ class Match {
         if (st > 0) {
             st--;
             stride = st;
-            if (st == 0) { direction = IDLE; }
+            if (st == 0) {
+                if (backing) { stride = 1; }
+                else { direction = IDLE; }
+            }
         }
         p.advance(input);
         if (buf > 0) {

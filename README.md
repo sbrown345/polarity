@@ -28,7 +28,7 @@ HOW TO PLAY opens five cards covering the buttons, touch, both fighters' swipes,
 | Input | Hana | Kaiden |
 | --- | --- | --- |
 | UP | Walk forward until release. Tap again for another step. | Same |
-| DOWN | Step back and guard for 0.6 seconds. Tap again to extend. A long press can open a watch shortcut. | Same |
+| DOWN | Step back and guard for 0.6 seconds. Tap again to extend. A long press can open a watch shortcut. On the web page, hold the key to keep guarding. | Same |
 | START | Jab. Press while moving forward for a kick. | Same |
 | Tap the left side | Hop forward over low attacks. | Same |
 | Tap the right side | Heavy strike above the waist, kick below. | Iron Will heavy, which shrugs off a hit during its windup |

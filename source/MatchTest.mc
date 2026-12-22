@@ -79,3 +79,24 @@ function ironWillArmour(logger) {
     Test.assertEqual(HEAVY, m.cpu.state);
     return true;
 }
+
+(:test)
+function guardLastsWhileHeld(logger) {
+    var m = new Match(HANA);
+    m.phase = LIVE;
+    m.direction = RETREAT;
+    m.stride = 18;
+    m.backing = true;
+    for (var i = 0; i < 40; i++) { m.step(); }
+    Test.assertEqual(RETREAT, m.direction);
+    m.backing = false;
+    m.step();
+    Test.assertEqual(IDLE, m.direction);
+    m.direction = RETREAT;
+    m.stride = 18;
+    for (var j = 0; j < 17; j++) { m.step(); }
+    Test.assertEqual(RETREAT, m.direction);
+    m.step();
+    Test.assertEqual(IDLE, m.direction);
+    return true;
+}
