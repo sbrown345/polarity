@@ -17,14 +17,14 @@ I can listen to the audio and video files directly. As a concrete verification o
 | [kaiden.mp3](../media/music/kaiden.mp3) — *Keys to an Empty Building* | 6 | **7** | Improved | No |
 | [final.mp3](../media/music/final.mp3) — *The Inner Light* | 7 | **8** | Improved | **Yes** |
 | [ending.mp3](../media/music/ending.mp3) — *The Other Side of the Door* | 7 | **8** | Improved | **Yes** |
-| Combat SFX ([sfx-combat.wav](../out/audio/sfx-combat.wav)) | 7 | **8** | Improved | **Yes** |
-| Motion SFX ([sfx-motion.wav](../out/audio/sfx-motion.wav)) | 6 | **7** | Improved | No |
-| Hana SFX ([sfx-hana.wav](../out/audio/sfx-hana.wav)) | 7 | **8** | Improved | **Yes** |
-| Kaiden SFX ([sfx-kaiden.wav](../out/audio/sfx-kaiden.wav)) | 7 | **8** | Improved | **Yes** |
-| Super SFX ([sfx-super.wav](../out/audio/sfx-super.wav)) | 8 | **9** | Improved | **Yes** |
-| Round SFX ([sfx-round.wav](../out/audio/sfx-round.wav)) | 7 | **8** | Improved | **Yes** |
-| Menu SFX ([sfx-menu.wav](../out/audio/sfx-menu.wav)) | 8 | **8** | Slightly improved | **Yes** |
-| Announcer ([sfx-voice.wav](../out/audio/sfx-voice.wav)) | 6 | **5** | **Got worse overall** | No |
+| Combat SFX (sfx-combat.wav) | 7 | **8** | Improved | **Yes** |
+| Motion SFX (sfx-motion.wav) | 6 | **7** | Improved | No |
+| Hana SFX (sfx-hana.wav) | 7 | **8** | Improved | **Yes** |
+| Kaiden SFX (sfx-kaiden.wav) | 7 | **8** | Improved | **Yes** |
+| Super SFX (sfx-super.wav) | 8 | **9** | Improved | **Yes** |
+| Round SFX (sfx-round.wav) | 7 | **8** | Improved | **Yes** |
+| Menu SFX (sfx-menu.wav) | 8 | **8** | Slightly improved | **Yes** |
+| Announcer (sfx-voice.wav) | 6 | **5** | **Got worse overall** | No |
 | Intro Narration ([intro.mp4](../media/intro.mp4)) | 6 | **7** | Improved | No |
 
 **Bottom line:** Every non-vocal SFX group except Motion (`7`) now clears `8+`, and three of the five music tracks (`hana`, `final`, `ending`) now hit `8`. The remaining blockers are the **combat announcer** (`5/10` — speaker 64 lost baritone authority, `call_ko.wav` has an awkward splice, and `call_kaiden_wins.wav` clips `"Kaiden"` into *"Kiddn"*), **over-aggressive ducking on `intro.mp4`** (`7/10`), and lingering **GeneralUser GS stiffness** in `title.mp3` and `kaiden.mp3` (`7/10`).
@@ -88,14 +88,14 @@ I can listen to the audio and video files directly. As a concrete verification o
 
 ## 2. Sound Effects A/B Review
 
-### Combat — [sfx-combat.wav](../out/audio/sfx-combat.wav) — **8/10** (was **7/10**)
+### Combat — sfx-combat.wav — **8/10** (was **7/10**)
 - **What improved:**
   - [block.wav](../audio/sfx/block.wav) was completely transformed: shortening the bell (`218 -> 110 ms`), tightening the pitch drop (`420 -> 210 Hz` in `55 ms`), and adding the `2.5–6 kHz` metallic scrape eliminated the hollow "tin lid" clunk. It now snaps like an anime guard spark.
   - [hit_medium.wav](../audio/sfx/hit_medium.wav) gained real body from the `130 -> 55 Hz` chest thump and `15 ms` slap transient; it bridges `hit_light` and `hit_heavy` convincingly.
 - **What got worse:** Nothing.
 - **Remaining fixes:** None required for `8` (optional: shave ~15 ms off the tail of [block.wav](../audio/sfx/block.wav) at `0:00.08–0:00.12` if an even drier guard parry is desired).
 
-### Motion — [sfx-motion.wav](../out/audio/sfx-motion.wav) — **7/10** (was **6/10**)
+### Motion — sfx-motion.wav — **7/10** (was **6/10**)
 - **What improved:**
   - [land.wav](../audio/sfx/land.wav) is far sharper and cleaner — the `16 ms` boot tap (`1.2–3.5 kHz`) at `t=0` and trimmed tail cured the muffled cardboard-box thud.
   - [whiff_heavy.wav](../audio/sfx/whiff_heavy.wav) dropped its misleading pitched impact thud and now reads purely as air movement.
@@ -104,35 +104,35 @@ I can listen to the audio and video files directly. As a concrete verification o
   1. **`0:00.05–0:00.15` in [whiff_heavy.wav](../audio/sfx/whiff_heavy.wav):** Widen the bandpass filter Q and blend a touch more low-mid air (`250–500 Hz`) so it sounds like a broad heavy swing rather than a resonant filter sweep.
   2. **`0:00.02–0:00.10` in [land.wav](../audio/sfx/land.wav):** Add a slight boost to the `80–120 Hz` body behind the `16 ms` boot tap so landing feels grounded rather than just a heel click.
 
-### Hana — [sfx-hana.wav](../out/audio/sfx-hana.wav) — **8/10** (was **7/10**)
+### Hana — sfx-hana.wav — **8/10** (was **7/10**)
 - **What improved:**
   - [heart_cast.wav](../audio/sfx/heart_cast.wav) no longer sounds like a menu confirm chime attached to a whoosh: compressing the bell spacing (`41 -> 20 ms`) and adding the `587 Hz` saturated rising pulse fuses it into a cohesive beam launch.
   - [veil_step.wav](../audio/sfx/veil_step.wav) integrates its harmonic shimmer directly into the `104–268 ms` return sweep with a crisp `10 ms` crest snap, eliminating the detached trailing bells.
 - **What got worse:** Nothing.
 - **Remaining fixes:** Optional polish — raise the rising beam pulse ~`1.5 dB` relative to the opening sparkle in [heart_cast.wav](../audio/sfx/heart_cast.wav) (`0:00.00–0:00.10`) for extra projectile force.
 
-### Kaiden — [sfx-kaiden.wav](../out/audio/sfx-kaiden.wav) — **8/10** (was **7/10**)
+### Kaiden — sfx-kaiden.wav — **8/10** (was **7/10**)
 - **What improved:**
   - [iron_will.wav](../audio/sfx/iron_will.wav) improved dramatically: replacing the 3-note cookware/xylophone rattle with two low magnetic locks (`MIDI 57, 50` at `0` and `65 ms`) plus the `120 -> 52 Hz` saturated drop makes it sound like heavy dark armor engaging.
   - [gravity_sigil.wav](../audio/sfx/gravity_sigil.wav) now tightens physically into the `316 ms` slam thanks to the falling FM pitch and `180 -> 950 Hz` resonant low-pass sweep.
 - **What got worse:** Nothing.
 - **Remaining fixes:** None required to hold `8`.
 
-### Super — [sfx-super.wav](../out/audio/sfx-super.wav) — **9/10** (was **8/10**)
+### Super — sfx-super.wav — **9/10** (was **8/10**)
 - **What improved:**
   - [super_charge.wav](../audio/sfx/super_charge.wav) is a huge upgrade: replacing the 9 goofy discrete coin-like bell steps with a continuous rising fifth/octave sweep and sharp `20 ms` lock-in click makes the super startup feel genuinely intense.
   - [logos_bloom.wav](../audio/sfx/logos_bloom.wav) sounds cleaner and more luminous in its choral bloom after cutting the 5th harmonic (`0.32 -> 0.14`).
 - **What got worse:** Nothing.
 - **Remaining fixes:** None.
 
-### Round — [sfx-round.wav](../out/audio/sfx-round.wav) — **8/10** (was **7/10**)
+### Round — sfx-round.wav — **8/10** (was **7/10**)
 - **What improved:**
   - [meter_full.wav](../audio/sfx/meter_full.wav) now clearly signals "super gauge ignited" thanks to the `60 ms` electric spark transient at `t=0` and tighter `28 ms` chime spacing.
   - [round_open.wav](../audio/sfx/round_open.wav) gained sharp anime steel clash impact at `84 ms`.
 - **What got worse:** Nothing.
 - **Remaining fixes:** None required for `8`.
 
-### Menu — [sfx-menu.wav](../out/audio/sfx-menu.wav) — **8/10** (was **8/10**)
+### Menu — sfx-menu.wav — **8/10** (was **8/10**)
 - **What improved:**
   - [menu_select.wav](../audio/sfx/menu_select.wav) gained subtle tactile weight from the `45 ms` `180 -> 90 Hz` low-mid thump, and [menu_back.wav](../audio/sfx/menu_back.wav) feels crisper with its `25 ms` air brush and shortened `70 ms` second note.
 - **What got worse:** Nothing.
@@ -142,7 +142,7 @@ I can listen to the audio and video files directly. As a concrete verification o
 
 ## 3. Voice / Announcer A/B Review
 
-### [sfx-voice.wav](../out/audio/sfx-voice.wav) — **5/10** (was **6/10**)
+### sfx-voice.wav — **5/10** (was **6/10**)
 - **What improved:**
   - Consonants are noticeably cleaner and less muffled/throaty across the board (`-1.5` semitones + `+3 dB` at `5 kHz` vs. the old raw `19300 -> 16000` sample-rate pitch-down).
   - Removing the stamped `t=0` `s.drop` thud from round/win/perfect calls cleaned up [call_round_one.wav](../audio/sfx/call_round_one.wav), [call_round_two.wav](../audio/sfx/call_round_two.wav), [call_final_round.wav](../audio/sfx/call_final_round.wav), [call_perfect.wav](../audio/sfx/call_perfect.wav), [call_hana_wins.wav](../audio/sfx/call_hana_wins.wav), and [call_kaiden_wins.wav](../audio/sfx/call_kaiden_wins.wav).
@@ -177,8 +177,8 @@ I can listen to the audio and video files directly. As a concrete verification o
 
 ## Ranked List: What Still Stops Polarity Audio Reaching 8+ Everywhere
 
-1. **Combat Announcer Voice & Splicing ([sfx-voice.wav](../out/audio/sfx-voice.wav), `5/10`):** Biggest single gap and the only item that regressed. Speaker 64 sounds light/conversational rather than authoritative, [call_ko.wav](../audio/sfx/call_ko.wav) has an audible two-take splice with a flat *"OH!"*, and [call_kaiden_wins.wav](../audio/sfx/call_kaiden_wins.wav) clips `"Kaiden"` to *"Kiddn"*. Needs an ear-selected deep voice (or expressive/acted takes if `8+` hype is required), continuous `"K.O.!"` delivery, and fixed `"Kaiden"` phonemes.
+1. **Combat Announcer Voice & Splicing (sfx-voice.wav, `5/10`):** Biggest single gap and the only item that regressed. Speaker 64 sounds light/conversational rather than authoritative, [call_ko.wav](../audio/sfx/call_ko.wav) has an audible two-take splice with a flat *"OH!"*, and [call_kaiden_wins.wav](../audio/sfx/call_kaiden_wins.wav) clips `"Kaiden"` to *"Kiddn"*. Needs an ear-selected deep voice (or expressive/acted takes if `8+` hype is required), continuous `"K.O.!"` delivery, and fixed `"Kaiden"` phonemes.
 2. **Intro Narration Music-Ducking Pumping ([intro.mp4](../media/intro.mp4), `7/10`):** Deep `-11 dB` + `-7 dB` cuts make the `0:33–0:40` title-card brass drop into a noticeable hole and pump back up. Halving the ducking depth with smoother release will push `intro.mp4` straight to `8`.
 3. **Boxy GM Distortion Guitar & Missing Return Build in [kaiden.mp3](../media/music/kaiden.mp3) (`7/10`):** Sub-bass and room drums fixed the low end, but the sustained GM distorted guitar notes (`0:27–0:55`, `1:22–1:51`) still sound synthetic, and `1:22` needs a 1-bar turnaround pickup.
 4. **GM Synth/Brass Expression & Stiff Phrasing in [title.mp3](../media/music/title.mp3) (`7/10`):** Needs softer/de-harshed backing in `0:58–1:27`, stronger CC11 swells on held brass (`0:29–0:57`, `1:42–1:54`), and slightly heavier low-end weight in Kaiden's `1:27–1:54` passage.
-5. **Narrow Filter Sweep & Light Landing Weight in Motion SFX ([sfx-motion.wav](../out/audio/sfx-motion.wav), `7/10`):** Broaden the bandpass Q in [whiff_heavy.wav](../audio/sfx/whiff_heavy.wav) and add a touch more `80–120 Hz` weight behind [land.wav](../audio/sfx/land.wav)'s sharp `16 ms` boot tap.
+5. **Narrow Filter Sweep & Light Landing Weight in Motion SFX (sfx-motion.wav, `7/10`):** Broaden the bandpass Q in [whiff_heavy.wav](../audio/sfx/whiff_heavy.wav) and add a touch more `80–120 Hz` weight behind [land.wav](../audio/sfx/land.wav)'s sharp `16 ms` boot tap.

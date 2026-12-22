@@ -3,7 +3,7 @@
 ## Audio Input Verification
 
 I can directly listen to audio and video files. As a concrete check:
-- In [sfx-menu.wav](../out/audio/sfx-menu.wav) (~1.74 s total), I hear four distinct cues followed by silent air: a dry mechanical tick at `0:00.00–0:00.08` ([tick.wav](../audio/sfx/tick.wav)), a quick high pip at `0:00.08–0:00.16` ([menu_move.wav](../audio/sfx/menu_move.wav)), a bright three-note ascending chime at `0:00.16–0:00.38` ([menu_select.wav](../audio/sfx/menu_select.wav)), a soft two-note descending chime at `0:00.38–0:00.54` ([menu_back.wav](../audio/sfx/menu_back.wav)), and quiet output keepalive through `0:01.74`.
+- In sfx-menu.wav (~1.74 s total), I hear four distinct cues followed by silent air: a dry mechanical tick at `0:00.00–0:00.08` ([tick.wav](../audio/sfx/tick.wav)), a quick high pip at `0:00.08–0:00.16` ([menu_move.wav](../audio/sfx/menu_move.wav)), a bright three-note ascending chime at `0:00.16–0:00.38` ([menu_select.wav](../audio/sfx/menu_select.wav)), a soft two-note descending chime at `0:00.38–0:00.54` ([menu_back.wav](../audio/sfx/menu_back.wav)), and quiet output keepalive through `0:01.74`.
 - In [intro.mp4](../media/intro.mp4) (41 s), I hear the steel-hatch knocks and sparse minor electric-piano/bell groove from `0:00–0:29` under eight calm baritone voice lines (*"We greet you at the close of a cycle."* at `0:01–0:03` through *"We have kept the sound of that hour."* at `0:25–0:27`), followed by the brass/drum surge at `0:29` and *"Hear it again."* (`0:33–0:34`) / *"The harvest is upon you."* (`0:38–0:40`).
 
 ---
@@ -12,7 +12,7 @@ I can directly listen to audio and video files. As a concrete check:
 
 - **Music (`6–7/10` across tracks):** Compositionally ambitious and structurally strong — every battle track has real themes, contrasting sections, and character storytelling, and **none of the tracks suffer from droning, detuned "wowow" saw pads or clipping**. What holds the soundtrack back from sounding like a true arcade fighter is **GeneralUser GS SoundFont stiffness and robotic synthesized drums**: uniform note velocities, boxy GM brass/overdrive guitars, and a flat noise-burst snare keep the fast tracks feeling more like clean, well-arranged MIDI than punchy live/arcade production.
 - **SFX (`6–8/10` across groups):** Surprisingly strong for pure code synthesis — **hits do not sound like beeps**, Hana and Kaiden have unmistakable sonic identities, and the super finishers ([logos_bloom.wav](../audio/sfx/logos_bloom.wav), [crown.wav](../audio/sfx/crown.wav), [ko_boom.wav](../audio/sfx/ko_boom.wav)) land with real anime weight. The weaker spots are a hollow/toy-like [block.wav](../audio/sfx/block.wav), a muffled [land.wav](../audio/sfx/land.wav), a clattery [iron_will.wav](../audio/sfx/iron_will.wav), and an overly "menu-chime" [heart_cast.wav](../audio/sfx/heart_cast.wav) / [super_charge.wav](../audio/sfx/super_charge.wav).
-- **Announcer (`6/10`) & Intro Narration (`6/10`):** Dignified and intelligible rather than silly, avoiding cheap robotic vocoder clichés, but unmistakably TTS-paced. The combat announcer ([sfx-voice.wav](../out/audio/sfx-voice.wav)) sounds too polite on *"K.O.!"* and slightly throaty from raw sample-rate down-pitching; the intro narrator ([intro.mp4](../media/intro.mp4)) loses intelligibility at `0:33` and `0:38` when the brass slams in, and breaks a single two-part question across an artificial downward cadence at `0:11–0:17`.
+- **Announcer (`6/10`) & Intro Narration (`6/10`):** Dignified and intelligible rather than silly, avoiding cheap robotic vocoder clichés, but unmistakably TTS-paced. The combat announcer (sfx-voice.wav) sounds too polite on *"K.O.!"* and slightly throaty from raw sample-rate down-pitching; the intro narrator ([intro.mp4](../media/intro.mp4)) loses intelligibility at `0:33` and `0:38` when the brass slams in, and breaks a single two-part question across an artificial downward cadence at `0:11–0:17`.
 
 ---
 
@@ -67,49 +67,49 @@ I can directly listen to audio and video files. As a concrete check:
 
 ## 2. Sound Effects Review
 
-### Combat — [sfx-combat.wav](../out/audio/sfx-combat.wav) — **7/10**
+### Combat — sfx-combat.wav — **7/10**
 - **Character:** Hits genuinely read as punches/impacts, **not beeps**. [hit_light.wav](../audio/sfx/hit_light.wav) is crisp and snappy; [hit_medium.wav](../audio/sfx/hit_medium.wav) has solid mid thud; [hit_heavy.wav](../audio/sfx/hit_heavy.wav) packs a satisfying crack, multi-transient scatter, and heavy low drop.
 - **Weakest individual sound:** **[block.wav](../audio/sfx/block.wav)** — the long inharmonic bell partials (`218 ms`) plus low pitch drop (`338 -> 162 Hz`) sound hollow and slightly toy-like ("clunking tin lid") rather than a tight anime guard spark.
   - **Fixes:** Shorten the bell decay from `218 ms` to `~110 ms`, raise and tighten the pitch drop (`420 -> 210 Hz` in `55 ms`), and layer a crisp `0–25 ms` high-passed metallic scrape (`2.5–6 kHz`) at impact.
 - **Secondary polish:** **[hit_medium.wav](../audio/sfx/hit_medium.wav)** is a bit dry/boxy between light and heavy — add a tight `130 -> 55 Hz` (`~90 ms`) chest thump and a `15 ms` delayed cloth/skin slap transient.
 
-### Motion — [sfx-motion.wav](../out/audio/sfx-motion.wav) — **6/10**
+### Motion — sfx-motion.wav — **6/10**
 - **Character:** [dash.wav](../audio/sfx/dash.wav) is sharp and urgent, and [whiff_light.wav](../audio/sfx/whiff_light.wav) / [jump.wav](../audio/sfx/jump.wav) do their job cleanly without cluttering the watch speaker.
 - **Weakest individual sound:** **[land.wav](../audio/sfx/land.wav)** — sounds like a muffled cardboard box thump + puff of noise rather than boots hitting the stage.
   - **Fixes:** Add a sharp `12–18 ms` mid-high boot-tap transient (`1.2–3.5 kHz`) at `t=0`, shorten the pitched body drop (`137 -> 75 ms`), and trim the muddy `300–500 Hz` noise tail.
 - **Secondary polish:** **[whiff_heavy.wav](../audio/sfx/whiff_heavy.wav)** has a subtle pitched thud (`288 -> 93 Hz` at `76 ms`) inside a missed swing; replace it with a tighter, resonant bandpass air sweep (`350 -> 1400 -> 280 Hz`) so a whiff never sounds like contact.
 
-### Hana — [sfx-hana.wav](../out/audio/sfx-hana.wav) — **7/10**
+### Hana — sfx-hana.wav — **7/10**
 - **Character & Distinction:** Completely distinct from Kaiden — bright, radiant fifths and upward air sweeps. [heart_impact.wav](../audio/sfx/heart_impact.wav) and [rising_lotus.wav](../audio/sfx/rising_lotus.wav) sell her luminous open-palm energy well.
 - **Weakest individual sound:** **[heart_cast.wav](../audio/sfx/heart_cast.wav)** — the 4 spaced bell notes (`41 ms` apart) over air read slightly like a **menu confirm chime attached to a whoosh** rather than launching an energy ray.
   - **Fixes:** Compress the shimmer spacing (`41 ms -> 18–22 ms`) so it fuses into a single radiant burst, and add a saturated upward beam pulse (`~587 Hz` sweeping bright) at release.
 - **Secondary polish:** **[veil_step.wav](../audio/sfx/veil_step.wav)** ends with three faint trailing bells (`141 ms`) that feel detached from the teleport swoosh — blend a tighter high-harmonic shimmer directly into the reappearance sweep (`104–268 ms`) with a crisp `10 ms` materialization snap.
 
-### Kaiden — [sfx-kaiden.wav](../out/audio/sfx-kaiden.wav) — **7/10**
+### Kaiden — sfx-kaiden.wav — **7/10**
 - **Character & Distinction:** Immediately dark, metallic, and magnetic — FM growls, sub collapses, and cold steel clangs leave zero confusion with Hana. [lance_impact.wav](../audio/sfx/lance_impact.wav) feels vicious and heavy, and [abyss_step.wav](../audio/sfx/abyss_step.wav) is a sharp dark crossover.
 - **Weakest individual sound:** **[iron_will.wav](../audio/sfx/iron_will.wav)** — three staggered mid-high bells (`0, 43, 86 ms` at `MIDI 74, 69, 64`) sound slightly like clattering cookware/xylophone hits rather than heavy magnetic armor activating.
   - **Fixes:** Drop the metallic bells down an octave (`MIDI 57 / 50`), stack them as a single tight double-lock (`0 ms` + `65 ms`) instead of a 3-note rattle, and anchor with a deeper saturated sub lock (`120 -> 52 Hz`).
 - **Secondary polish:** **[gravity_sigil.wav](../audio/sfx/gravity_sigil.wav)** has a static-sounding `387 ms` FM buzz before its awesome `316 ms` collapse slam — sweep a resonant low-pass filter (`180 -> 950 Hz`) and pitch-pull inward across the buildup so the pull physically tightens.
 
-### Super — [sfx-super.wav](../out/audio/sfx-super.wav) — **8/10**
+### Super — sfx-super.wav — **8/10**
 - **Character:** The strongest SFX group in the bank. [logos_bloom.wav](../audio/sfx/logos_bloom.wav) (setup hit -> massive second bloom + radiant major choral chord) and [crown.wav](../audio/sfx/crown.wav) (growl setup -> crushing impact + four descending dark judgment bells) are genuinely inspired fighting-game sound design, and [ko_boom.wav](../audio/sfx/ko_boom.wav) hits with real knockout weight.
 - **Weakest individual sound:** **[super_charge.wav](../audio/sfx/super_charge.wav)** — the 9 discrete accelerating bells (`MIDI 57 + i*4`, a whole-tone/augmented climb) sound a bit goofy/arcade-coin-collect next to the serious gravity swell.
   - **Fixes:** Replace the 9 stepped bell notes with a continuous rising pitch-sweep / tight octave-fifth harmonic shimmer fused to the noise crest, ending in a sharp `20 ms` lock-in click.
 - **Secondary polish:** In **[logos_bloom.wav](../audio/sfx/logos_bloom.wav)**, the choral chord's odd harmonics (`3p` at `0.42` + `5p` at `0.32`) sound slightly reedy/buzzy; trim the 5th harmonic (`0.32 -> 0.14`) for a purer luminous swell.
 
-### Round — [sfx-round.wav](../out/audio/sfx-round.wav) — **7/10**
+### Round — sfx-round.wav — **7/10**
 - **Character:** Clear, readable cues that cut cleanly through combat without muddying the mix. [round_fight.wav](../audio/sfx/round_fight.wav) has good urgency.
 - **Weakest individual sound:** **[meter_full.wav](../audio/sfx/meter_full.wav)** — four bare chimes alone sound a bit too close to Hana's specials or a menu confirm.
   - **Fixes:** Prepend a brisk `60 ms` electric spark/air ignition transient at `t=0` and tighten the chime spacing (`42 -> 28 ms`) so it reads instantly as "super gauge charged."
 - **Secondary polish:** **[round_open.wav](../audio/sfx/round_open.wav)** feels slightly gentle for an anime round banner — add a sharper metallic clash transient at `84 ms` as the chime enters.
 
-### Menu — [sfx-menu.wav](../out/audio/sfx-menu.wav) — **8/10**
+### Menu — sfx-menu.wav — **8/10**
 - **Character:** Clean, cohesive, pleasant, and completely free of harsh 8-bit beeping. Well-tailored to a watch UI while echoing the game's fifth-based bell language.
 - **Weakest individual sound:** **[menu_select.wav](../audio/sfx/menu_select.wav)** — clean, but slightly delicate/weightless for locking in a fighter in an action game.
   - **Fixes:** Layer a subtle, tight low-mid thump (`180 -> 90 Hz`, `45 ms`, low gain) beneath the first chime note for tactile confirmation weight.
 - **Secondary polish:** **[menu_back.wav](../audio/sfx/menu_back.wav)** rings slightly soft/long on its second note; shorten the second bell's decay (`100 -> 70 ms`) and add a faint `25 ms` air brush at `t=0`.
 
-### Voice / Announcer — [sfx-voice.wav](../out/audio/sfx-voice.wav) — **6/10**
+### Voice / Announcer — sfx-voice.wav — **6/10**
 - **Epic or silly?** Neither silly nor campy — for local Piper TTS, the arena echo and baritone weight make it surprisingly dignified and completely intelligible. However, it lands closer to **"solemn ceremonial referee / calm TTS"** than **epic fighting-game hype**. The `asetrate=19300 -> 16000` sample-rate pitch-down darkens consonants into a mild throatiness, and every call shares an identical `t=0` low "bwoom" thud (`s.drop(0, 184, 232, 67)`).
 - **Weakest individual sounds:**
   - **[call_ko.wav](../audio/sfx/call_ko.wav)** (weakest): Delivered with flat, matter-of-fact pacing (*"Kay oh."*) instead of explosive knockout drama.
