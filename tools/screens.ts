@@ -27,6 +27,15 @@ async function trimmed(image: Buffer) {
 type Style = {size: number; fill?: [string, string]; stroke?: string; glow?: string; spacing?: number;
   family?: string; italic?: boolean; weight?: number; anchor?: "middle" | "start" | "end"};
 
+async function inkWidth(family: string) {
+  const text = `<text x="450" y="100" text-anchor="middle" font-family="${family}" font-weight="900" font-style="italic" font-size="76">POLARITY</text>`;
+  const {data, info} = await sharp(svg(text, 900, 200)).ensureAlpha().raw().toBuffer({resolveWithObject: true});
+  return opaqueBox(data, info.width, info.height)!.width;
+}
+
+// Only macOS has HEAVY. Another system draws a wider font in its place, which runs off the round screen.
+const HEAVY_SQUEEZE = await inkWidth(HEAVY) === await inkWidth("No Such Font") ? 0.79 : 1;
+
 let gradients = 0;
 // Heavy fighting-game type: a vertical gradient fill, a dark stroke, an outer glow.
 export function title(text: string, x: number, y: number, s: Style) {
@@ -38,10 +47,12 @@ export function title(text: string, x: number, y: number, s: Style) {
   const glow = s.glow ? `<filter id="${id}g" x="-30%" y="-60%" width="160%" height="220%">
       <feGaussianBlur stdDeviation="${s.size / 9}"/></filter>
     <text ${font} fill="${s.glow}" stroke="${s.glow}" stroke-width="${s.size / 8}" filter="url(#${id}g)">${esc(text)}</text>` : "";
-  return `<linearGradient id="${id}" x1="0" y1="${y - s.size * 0.8}" x2="0" y2="${y}" gradientUnits="userSpaceOnUse">
+  const squeeze = s.family ? 1 : HEAVY_SQUEEZE;
+  const lettering = `<linearGradient id="${id}" x1="0" y1="${y - s.size * 0.8}" x2="0" y2="${y}" gradientUnits="userSpaceOnUse">
       <stop stop-color="${top}"/><stop offset="1" stop-color="${bottom}"/></linearGradient>${glow}
     <text ${font} fill="none" stroke="${s.stroke ?? "#0a0716"}" stroke-width="${s.size / 7}" stroke-linejoin="round">${esc(text)}</text>
     <text ${font} fill="url(#${id})">${esc(text)}</text>`;
+  return squeeze === 1 ? lettering : `<g transform="translate(${x * (1 - squeeze)}) scale(${squeeze} 1)">${lettering}</g>`;
 }
 
 function band(y: number, height: number, opacity = 0.82, fade = 26) {
