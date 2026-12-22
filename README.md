@@ -48,7 +48,18 @@ After a loss, START retries the chapter within ten seconds. BACK returns to the 
 
 ## Building
 
-`bun tools/build.ts && mj build . --release` builds the watch app using [monkeyjump](https://github.com/sbrown345/monkeyjump) (set `MJ` to your monkeyjump checkout, default `../monkeyjump`). Install FFmpeg with the libopus encoder first. The build uses the checked-in music, film and effects. `art/SPEC.md` covers the art the build expects, `AUDIO.md` the sound bank, and [CREDITS.md](CREDITS.md) third-party voice and SoundFont attributions. The build also writes where each button sits around the screen, from the watch's `simulator.json` in the Connect IQ device files (`tools/buttons.ts`), for How to Play's buttons card. `bun tools/evidence.ts [story|moves|onboard|perf|record|memory]` replays the scripted runs in `test/` and writes screenshots, perf reports, recordings and graphics-memory figures to `out/evidence/`. `test/onboard.mj` walks the menu, every How to Play card, settings and a first fight in which every prompt appears and clears.
+You need Bun, FFmpeg with the libopus encoder, the Connect IQ SDK with the fenix 9 Pro, and [monkeyjump](https://github.com/sbrown345/monkeyjump) (`mj`). Set `MJ` to your monkeyjump checkout if it isn't in `../monkeyjump`.
+
+```sh
+bun install
+bun tools/build.ts          # bake the art, sound and story into gen/
+mj build . --release        # release: bin/release/Polarity.prg
+mj build .                  # debug: bin/Polarity.prg
+```
+
+The logo and banners use Avenir Next Condensed, which comes with macOS. On other systems the build draws them in the default font, squeezed to the same width.
+
+The build uses the checked-in music, film and effects. `art/SPEC.md` covers the art the build expects, `AUDIO.md` the sound bank, and [CREDITS.md](CREDITS.md) the art, voice and SoundFont credits. The build also writes where each button sits around the screen, from the watch's `simulator.json` in the Connect IQ device files (`tools/buttons.ts`), for How to Play's buttons card. `bun tools/evidence.ts [story|moves|onboard|perf|record|memory]` replays the scripted runs in `test/` and writes screenshots, perf reports, recordings and graphics-memory figures to `out/evidence/`. `test/onboard.mj` walks the menu, every How to Play card, settings and a first fight in which every prompt appears and clears.
 
 After a debug build, run `bun tools/captions.ts` to capture every intro and pre-fight caption on both story routes. Each frame in `out/evidence/captions/` has a matching crop at twice the size. See the [menu and intro comparison](docs/evidence/menus/contact.png).
 
