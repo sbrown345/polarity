@@ -1,5 +1,7 @@
 # Evidence
 
+The commits, branches and `out/review-*.md` files named here are from before this repo was published, so they aren't in it.
+
 `bun tools/evidence.ts [story|moves|perf|record|memory]` replays the scripts in `test/` and `perf.json` and writes screenshots, perf reports, recordings and graphics-memory figures to `out/evidence/`. Screenshots come from the debug build (`bin/Polarity.prg`); timings and memory come from the release build (`bin/release/Polarity.prg`). All runs are in mj, on the simulated fenix 9 Pro, not on the watch. Everything here comes from the head of `wt/engine2`. The "before" images and numbers come from 97ce587, the build these changes started from; in the Review 2 section and the frame-time table's last column they come from 8089329, where review 2 started.
 
 ## Runs

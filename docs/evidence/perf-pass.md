@@ -1,5 +1,7 @@
 # Performance Pass (`wt/perf`)
 
+The commits and branches named here are from before this repo was published, so they aren't in it.
+
 All timings and graphics-pool figures come from `mj` on the simulated fenix 9 Pro (`fenix9pro51mm`) against the release build (`bin/release/Polarity.prg`), starting from `8089329`. Every budget holds with all three previously cut effects restored (normal-hit bloom/flash/sparks, super/ultimate afterimages, and the far stage parallax plane).
 
 ## Frame times (before vs after)
