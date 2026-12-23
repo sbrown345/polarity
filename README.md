@@ -57,6 +57,8 @@ mj build . --release        # release: bin/release/Polarity.prg
 mj build .                  # debug: bin/Polarity.prg
 ```
 
+To see how the game works while you play it in a browser, run `mj web . out/polarity.html --build --debug`, open the page and press **DevTools**. The **Fight** tab shows what each move can hit and when it leaves you open, **Opponent** shows how the CPU picks its next move, and **Frame** shows the layers of the picture pulled apart.
+
 The logo and banners use Avenir Next Condensed, which comes with macOS. On other systems the build draws them in the default font, squeezed to the same width.
 
 The build uses the checked-in music, film and effects. `art/SPEC.md` covers the art the build expects, `AUDIO.md` the sound bank, and [CREDITS.md](CREDITS.md) the art, voice and SoundFont credits. The build also writes where each button sits around the screen, from the watch's `simulator.json` in the Connect IQ device files (`tools/buttons.ts`), for How to Play's buttons card. `bun tools/evidence.ts [story|moves|onboard|perf|record|memory]` replays the scripted runs in `test/` and writes screenshots, perf reports, recordings and graphics-memory figures to `out/evidence/`. `test/onboard.mj` walks the menu, every How to Play card, settings and a first fight in which every prompt appears and clears.
