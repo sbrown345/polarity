@@ -9,7 +9,7 @@ Every launch starts muted. Tapping the speaker enables audio for that session. A
 | OFF | Silent. Choose another mode to enable the speaker. |
 | EFFECTS | Menu cues, film knocks, combat effects and announcer |
 | MUSIC | The narrated film mix and the score, without separate cues |
-| ALL | The narrated film mix, the score, combat effects and announcer |
+| ALL | The narrated film mix, the score, supers, knockouts and announcer. Ordinary moves are vibration only |
 
 ### Music on the watch
 
@@ -28,7 +28,7 @@ The intro uses the film's complete mix, including the narrator and knocks. Its t
 
 Each chapter theme runs from VS through the dialogue, rounds and result. Pausing keeps the chapter theme, including while you read How to Play. The loops use 24 bars, starting at bar 9 for Hana and Kaiden and bar 57 for The Inner Light. The short fades at each boundary reduce clicks.
 
-The fenix 9 Pro plays one app clip at a time. An effect replaces the score. The watch reports zero for playback position, so `Feedback` keeps time through the effect and seeks into the WAV when the audible part ends. Music keeps the output warm between effects. The WAV loops avoid the extra work of Opus playback during combat. In ALL, whiffs, movement cues and landings leave room for the score. Hits, blocks, specials, countdown ticks and calls still play. The meter chime yields to a higher-priority sound already playing.
+The fenix 9 Pro plays one app clip at a time. An effect replaces the score. The watch reports zero for playback position, so `Feedback` keeps time through the effect and seeks into the WAV when the audible part ends. Music keeps the output warm between effects. The WAV loops avoid the extra work of Opus playback during combat. In ALL, only supers, knockouts, round stings and calls stop the fight music, plus the knocks in the epilogue. Hits, blocks, specials, movement, the meter chime and countdown ticks stay silent, and every contact vibrates. In EFFECTS all of them play, and the meter chime yields to a higher-priority sound already playing.
 
 ### Effects and announcer
 

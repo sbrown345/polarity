@@ -17,7 +17,7 @@ The intro plays at launch and again after 25 seconds on the title or its menu. T
 
 Every launch starts muted. Tap the crossed-out speaker at the top of the intro, title or Home screen to hear the game. On fighter select it sits at the upper left, above the arrow. Tap it again to mute. During the film, the soundtrack joins at the current scene.
 
-SETTINGS and the pause menu put the speaker beside SOUND. Tap the speaker to mute or unmute this session. Select the SOUND row to cycle through OFF, EFFECTS, MUSIC and ALL. The game remembers that choice and defaults to ALL. OFF disables the speaker until you choose another mode.
+SETTINGS and the pause menu put the speaker beside SOUND. Tap the speaker to mute or unmute this session. Select the SOUND row to cycle through OFF, EFFECTS, MUSIC and ALL. The game remembers that choice and defaults to ALL. In ALL the fight music plays on through ordinary moves, and you feel the hits and blocks as vibration. Supers, knockouts and the announcer cut in, then the music carries on in time. OFF disables the speaker until you choose another mode.
 
 UP and DOWN move, START picks, BACK goes back, and a tap picks a row. The menu opens on STORY, so START twice from the title reaches the select screen. On the select screen, UP or DOWN switches fighter and START picks. START skips the VS screen and advances the pre-fight exchange. BACK skips the whole exchange.
 

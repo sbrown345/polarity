@@ -67,6 +67,7 @@ const VIBES = [
 ];
 
 // Most important first: one update plays one sound and one vibration, so a KO isn't replaced by the meter chime it fills.
+// In ALL, only the sounds down to SFX_CROWN stop the fight music, and in the epilogue the knocks, which use SFX_BLOCK.
 const SOUND_ORDER = [SFX_KO_BOOM, SFX_CALL_KO, SFX_CALL_PERFECT, SFX_CALL_HANA_WINS, SFX_CALL_KAIDEN_WINS, SFX_CUT_IN,
     SFX_SUPER_CHARGE, SFX_CALL_FINAL_ROUND, SFX_CALL_ROUND_TWO, SFX_CALL_ROUND_ONE, SFX_CALL_FIGHT, SFX_ROUND_FIGHT,
     SFX_ROUND_OPEN, SFX_LOGOS_BLOOM, SFX_CROWN, SFX_HEART_IMPACT, SFX_LANCE_IMPACT, SFX_HIT_HEAVY, SFX_HIT_MEDIUM,
@@ -130,7 +131,7 @@ class Feedback {
     function play(id, now) {
         if (!enabled || (sound & SOUND_EFFECTS) == 0 || id >= clips.size()) { return; }
         if (sound == SOUND_ALL && (track == MUSIC_INTRO || track == MUSIC_TITLE ||
-            (soundRank[id] >= soundRank[SFX_WHIFF_HEAVY] && id != SFX_TICK))) { return; }
+            (soundRank[id] > soundRank[SFX_CROWN] && (id != SFX_BLOCK || track != MUSIC_ENDING)))) { return; }
         if (id == SFX_METER_FULL && last >= 0 && now < until - SOUND_PAD_MS && soundRank[last] < soundRank[id]) { return; }
         if (asked < 0 || soundRank[id] < soundRank[asked]) {
             asked = id;

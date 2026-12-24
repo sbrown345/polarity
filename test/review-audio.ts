@@ -66,10 +66,13 @@ run("press enter; until view.mode == 4 8s; press back; until view.fight.phase ==
 const kaiden = expectClip("music_kaiden.wav", 4);
 run("press back; tap 233 298; wait 300ms; tap 233 114; wait 300ms");
 const before = clips().length;
-run("swipe left; wait 1600ms");
+run("set view.fight.player.x -40; set view.fight.cpu.x 40; swipe left; wait 1600ms");
+if ((read(game, "view.fight.cpu.life") as number) >= 1000) fail("The special missed");
+if (clips().length !== before) fail("An ordinary hit interrupted Kaiden's theme in ALL");
+run("set view.fight.player.meter 100; swipe down; wait 4s");
 const after = clips().slice(before);
 const score = expectClip("music_kaiden.wav");
-if (!after.some(e => e.sym !== kaiden.sym) || score.fromMs < 1000) fail("ALL did not interrupt and resume Kaiden's theme");
+if (!after.some(e => e.sym !== kaiden.sym) || score.fromMs < 1000) fail("A super did not interrupt and resume Kaiden's theme in ALL");
 run("press back; tap 54 298; wait 300ms");
 if (output().audio.playing || !read(game, "view.paused")) fail("Pause speaker failed to mute in place");
 console.log("Silent launches, speaker toggle, film sync, Home, saved MUSIC and combat resume in ALL passed");
