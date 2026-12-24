@@ -58,9 +58,9 @@ expectClip("music_intro.ogg", 1);
 
 run("press enter; wait 300ms; press enter; wait 300ms; press enter; wait 400ms");
 expectClip("music_title.ogg", 2);
-run("tap 104 81; wait 300ms; tap 246 39; wait 300ms");
+run("tap 66 136; wait 300ms; tap 246 39; wait 300ms");
 if (output().audio.playing || read(game, "view.hero") !== 1) fail("Speaker and Kaiden selection overlap");
-run("tap 104 81; wait 200ms");
+run("tap 66 136; wait 200ms");
 expectClip("music_title.ogg", 3);
 run("press enter; until view.mode == 4 8s; press back; until view.fight.phase == 1 6s; set view.fight.held true");
 const kaiden = expectClip("music_kaiden.wav", 4);

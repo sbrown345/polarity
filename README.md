@@ -15,7 +15,7 @@ I locked the zoom and switched off camera shake in [monkeyjump](https://github.c
 
 The intro plays at launch and again after 25 seconds on the title or its menu. Press any button or tap outside the speaker to skip it. START on the title opens the menu. Pick STORY, HOW TO PLAY, SETTINGS or WATCH INTRO. WATCH INTRO replays the film and returns to the menu when you skip it or it ends.
 
-Every launch starts muted. Tap the crossed-out speaker at the top of the intro, title or Home screen to hear the game. On fighter select it sits to the left of CHOOSE YOUR PATH. Tap it again to mute. During the film, the soundtrack joins at the current scene.
+Every launch starts muted. Tap the crossed-out speaker at the top of the intro, title or Home screen to hear the game. On fighter select it sits at the upper left, above the arrow. Tap it again to mute. During the film, the soundtrack joins at the current scene.
 
 SETTINGS and the pause menu put the speaker beside SOUND. Tap the speaker to mute or unmute this session. Select the SOUND row to cycle through OFF, EFFECTS, MUSIC and ALL. The game remembers that choice and defaults to ALL. OFF disables the speaker until you choose another mode.
 
