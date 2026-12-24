@@ -13,7 +13,7 @@ A one-on-one fighter for the fenix 9 Pro. Hana Solenne and Kaiden Vorr fight thr
 
 I locked the zoom and switched off camera shake in [monkeyjump](https://github.com/sbrown345/monkeyjump) so you can follow the fighters through the beam attack.
 
-The intro plays at launch and again after 25 seconds on the title or its menu. Press any button or tap outside the speaker to skip it. START on the title opens the menu. Pick STORY, HOW TO PLAY, SETTINGS or WATCH INTRO. WATCH INTRO replays the film and returns to the menu when you skip it or it ends.
+The intro plays at launch and again after 25 seconds on the title or its menu. The film shows START: SKIP throughout. Any button skips it, and so does a tap outside the speaker. START on the title opens the menu. Pick STORY, HOW TO PLAY, SETTINGS or WATCH INTRO. WATCH INTRO replays the film and returns to the menu when you skip it or it ends.
 
 Every launch starts muted. Tap the crossed-out speaker at the top of the intro, title or Home screen to hear the game. On fighter select it sits at the upper left, above the arrow. Tap it again to mute. During the film, the soundtrack joins at the current scene.
 

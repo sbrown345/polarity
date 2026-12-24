@@ -613,6 +613,9 @@ class PolarityView extends WatchUi.View {
             dc.setColor(0xffffe3a6, -1);
             dc.drawText(233, top + INTRO_PAD, Graphics.FONT_XTINY, prologue, Graphics.TEXT_JUSTIFY_CENTER);
         }
+        dc.setFill(0xc0000000);
+        dc.fillRoundedRectangle(173, 412, 120, 28, 14);
+        centered(dc, 233, 426, TEXT_XS, MENU_GOLD, "START: SKIP");
     }
 
     function drawTitle(dc as Graphics.Dc, now) {
